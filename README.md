@@ -31,13 +31,18 @@ breaking them just to understand them better.
 - 🌐 **[Personal Portfolio](https://github.com/NimeshXTV/personal-portfolio-website)**  
   My personal portfolio website.
 
-## Open Source Contributions
+## open source contributions
+
 🔧 Contributing to open source and learning from real-world codebases.
 
-[![Contributor](https://img.shields.io/badge/6%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://github.com/search?q=org:kestra-io+author:NimeshXTV+is:pr+is:merged&type=pullrequests)
+- **[Kestra](https://github.com/kestra-io)**  
+  [![Kestra](https://img.shields.io/badge/6%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=white&labelColor=CDC5FF)](https://github.com/search?q=org%3Akestra-io+author%3ANimeshXTV+is%3Apr+is%3Amerged&type=pullrequests)
 
-- [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+- **[Apache Pulsar](https://github.com/apache)**  
+  [![Apache Pulsar](https://img.shields.io/badge/1%20PR%20MERGED-APACHE%20PULSAR-1F232C?style=for-the-badge&logo=apachepulsar&logoColor=white&labelColor=188FFF)](https://github.com/apache/pulsar/pull/27671)
 
+- **[Stirling-PDF](https://github.com/Stirling-Tools)**  
+  [![Stirling PDF](https://img.shields.io/badge/1%20PR%20MERGED-STIRLING--PDF-1F232C?style=for-the-badge&logo=github&logoColor=white&labelColor=E45F5F)](https://github.com/Stirling-Tools/Stirling-PDF/pull/8318)
 
 
 ## connect with me :)
