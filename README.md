@@ -36,7 +36,7 @@ breaking them just to understand them better.
 🔧 Contributing to open source and learning from real-world codebases.
 
 - **[Kestra](https://github.com/kestra-io)**  
-  [![Kestra](https://img.shields.io/badge/6%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=white&labelColor=CDC5FF)](https://github.com/search?q=org%3Akestra-io+author%3ANimeshXTV+is%3Apr+is%3Amerged&type=pullrequests)
+  [![Kestra](https://img.shields.io/badge/7%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=white&labelColor=CDC5FF)](https://github.com/search?q=org%3Akestra-io+author%3ANimeshXTV+is%3Apr+is%3Amerged&type=pullrequests)
 
 - **[Apache Pulsar](https://github.com/apache)**  
   [![Apache Pulsar](https://img.shields.io/badge/1%20PR%20MERGED-APACHE%20PULSAR-1F232C?style=for-the-badge&logo=apachepulsar&logoColor=white&labelColor=188FFF)](https://github.com/apache/pulsar/pull/27671)
