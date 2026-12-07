@@ -19,7 +19,7 @@ breaking them just to understand them better.
 - 📝 **[BlogNest](https://github.com/NimeshXTV/BlogNest)**  
   A personal blogging platform built with Spring Boot, Thymeleaf, PostgreSQL and Spring Security.
 
-- 🏦 **[Banking Management System](https://github.com/NimeshXTV/Banking-Management-System)**  
+- 🏦 **[Banking Management System](https://github.com/NimeshXTV/Banking-Management-System_)**  
   A Spring Boot banking API for accounts, deposits, withdrawals, transfers and transaction history.
 
 - 🧵 **[Multithreaded Web Server](https://github.com/NimeshXTV/multithreaded-web-server)**  
