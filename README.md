@@ -44,6 +44,9 @@ breaking them just to understand them better.
 - **[Stirling-PDF](https://github.com/Stirling-Tools)**  
   [![Stirling PDF](https://img.shields.io/badge/1%20PR%20MERGED-STIRLING--PDF-1F232C?style=for-the-badge&logo=github&logoColor=white&labelColor=E45F5F)](https://github.com/Stirling-Tools/Stirling-PDF/pull/8318)
 
+- **[Micronaut](https://github.com/micronaut-projects)**  
+  [![Micronaut](https://img.shields.io/badge/1%20PR%20MERGED-MICRONAUT-1F232C?style=for-the-badge&logo=github&logoColor=white&labelColor=00A6ED)](https://github.com/micronaut-projects/micronaut-core/pull/14667)
+
 
 ## connect with me :)
 
